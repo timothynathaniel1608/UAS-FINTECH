@@ -1,0 +1,1954 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FINTECH INSIGHT — Studi Kasus Perjalanan & Dinamika Finansial Varo Bank (2020–2026)</title>
+  <meta name="description" content="Portal berita analisis keuangan digital yang merangkum 15 sumber liputan media internasional dan analisis industri mengenai perjalanan Varo Bank dari lisensi OCC 2020 hingga pendanaan lifeline 2026." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #f8f7f4;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #efede8;
+      --bg-accent-soft: #eef4ff;
+      --text-primary: #14171f;
+      --text-secondary: #475063;
+      --text-muted: #6c7589;
+      --border-color: #dedad0;
+      --border-strong: #14171f;
+      --brand-primary: #0f294a;
+      --brand-accent: #c83e2b;
+      --brand-teal: #0d7377;
+      --brand-gold: #b47b18;
+      --shadow-sm: 0 2px 8px rgba(20, 23, 31, 0.05);
+      --shadow-md: 0 10px 28px rgba(20, 23, 31, 0.08);
+      --shadow-lg: 0 20px 45px rgba(20, 23, 31, 0.14);
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+    }
+
+    [data-theme="dark"] {
+      --bg-primary: #0e1117;
+      --bg-secondary: #161b24;
+      --bg-tertiary: #1f2633;
+      --bg-accent-soft: #1a273d;
+      --text-primary: #f1f3f7;
+      --text-secondary: #b7c0d1;
+      --text-muted: #8490a6;
+      --border-color: #2a3344;
+      --border-strong: #4d5b75;
+      --brand-primary: #4f8ef7;
+      --brand-accent: #f06553;
+      --brand-teal: #2ec4b6;
+      --brand-gold: #eab308;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
+      --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 20px 45px rgba(0, 0, 0, 0.5);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Breaking News Ticker */
+    .ticker-bar {
+      background: #111827;
+      color: #f9fafb;
+      font-size: 0.8rem;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      border-bottom: 1px solid #1f2937;
+    }
+
+    .ticker-label {
+      background: var(--brand-accent);
+      color: #ffffff;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.5rem 1rem;
+      white-space: nowrap;
+      z-index: 2;
+      font-size: 0.72rem;
+    }
+
+    .ticker-track {
+      display: flex;
+      white-space: nowrap;
+      animation: tickerScroll 42s linear infinite;
+      padding-left: 1.5rem;
+    }
+
+    .ticker-track:hover {
+      animation-play-state: paused;
+    }
+
+    .ticker-item {
+      margin-right: 3rem;
+      color: #e5e7eb;
+    }
+
+    .ticker-item strong {
+      color: #fbbf24;
+    }
+
+    @keyframes tickerScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Masthead Header */
+    .masthead {
+      background: var(--bg-secondary);
+      border-bottom: 2px solid var(--border-strong);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--border-color);
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .edition-meta {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .brand-title {
+      text-align: center;
+    }
+
+    .brand-title h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.55rem, 3vw, 2.25rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      color: var(--text-primary);
+    }
+
+    .brand-title h1 span {
+      color: var(--brand-accent);
+    }
+
+    .brand-subtitle {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--text-muted);
+      margin-top: 0.2rem;
+      font-weight: 600;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .btn-icon {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-color);
+      color: var(--text-primary);
+      padding: 0.48rem 0.85rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-icon:hover {
+      border-color: var(--brand-primary);
+      transform: translateY(-1px);
+    }
+
+    .nav-strip {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.6rem 0;
+      gap: 1rem;
+      overflow-x: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.4rem;
+      list-style: none;
+      white-space: nowrap;
+    }
+
+    .nav-links a {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 0.25rem 0;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--brand-accent);
+      border-bottom-color: var(--brand-accent);
+    }
+
+    .nav-badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      background: var(--bg-accent-soft);
+      color: var(--brand-primary);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Hero Editorial Section */
+    .hero-section {
+      padding: 2.25rem 0 1.75rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 2rem;
+      align-items: stretch;
+    }
+
+    .hero-main {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--brand-accent);
+      margin-bottom: 0.85rem;
+    }
+
+    .kicker-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--brand-accent);
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .hero-main h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.65rem, 2.8vw, 2.4rem);
+      line-height: 1.2;
+      font-weight: 800;
+      margin-bottom: 1rem;
+      color: var(--text-primary);
+    }
+
+    .hero-lead {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .btn-primary {
+      background: var(--brand-primary);
+      color: #ffffff;
+      border: none;
+      padding: 0.7rem 1.25rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.86rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      padding: 0.7rem 1.2rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.86rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--bg-tertiary);
+    }
+
+    /* Key Metrics Panel */
+    .metrics-panel {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .metric-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .metric-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .metric-value {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.75rem;
+      font-weight: 800;
+      margin: 0.4rem 0;
+      color: var(--brand-primary);
+    }
+
+    .metric-card.danger .metric-value {
+      color: var(--brand-accent);
+    }
+
+    .metric-card.teal .metric-value {
+      color: var(--brand-teal);
+    }
+
+    .metric-card.gold .metric-value {
+      color: var(--brand-gold);
+    }
+
+    .metric-desc {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    /* Financial Trajectory Chart Box */
+    .chart-section {
+      padding: 2rem 0;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 1.35rem;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .section-header h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+    }
+
+    .section-header p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .chart-box {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .trajectory-bars {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1rem;
+      align-items: end;
+      margin-top: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px dashed var(--border-color);
+    }
+
+    .t-col {
+      background: var(--bg-tertiary);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+      border: 1px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .t-year {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--brand-primary);
+    }
+
+    .t-stat {
+      font-size: 0.82rem;
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .t-bar-wrap {
+      height: 8px;
+      background: var(--border-color);
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 0.25rem 0;
+    }
+
+    .t-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    .t-note {
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+
+    /* Directory Controls */
+    .directory-section {
+      padding: 2.25rem 0;
+    }
+
+    .controls-panel {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .search-sort-row {
+      display: grid;
+      grid-template-columns: 1fr auto auto auto;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 0.65rem 1rem;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.88rem;
+    }
+
+    .search-input:focus {
+      outline: 2px solid var(--brand-primary);
+      border-color: transparent;
+    }
+
+    .select-control {
+      padding: 0.65rem 0.9rem;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .pill-btn {
+      background: var(--bg-tertiary);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-color);
+      padding: 0.42rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.79rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--brand-primary);
+      color: var(--text-primary);
+    }
+
+    .pill-btn.active {
+      background: var(--brand-primary);
+      color: #ffffff;
+      border-color: var(--brand-primary);
+    }
+
+    .results-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.1rem;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* News Cards Grid */
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.35rem;
+    }
+
+    .news-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      position: relative;
+    }
+
+    .news-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--brand-primary);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .card-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: var(--brand-primary);
+      color: #ffffff;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+    }
+
+    .card-cat {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      background: var(--bg-tertiary);
+      color: var(--text-secondary);
+    }
+
+    .card-cat.cat-regulasi { background: #e0f2fe; color: #0369a1; }
+    .card-cat.cat-burn { background: #fee2e2; color: #b91c1c; }
+    .card-cat.cat-strategi { background: #dcfce7; color: #15803d; }
+    .card-cat.cat-valuasi { background: #fef3c7; color: #b45309; }
+    .card-cat.cat-laporan { background: #f3e8ff; color: #7e22ce; }
+
+    [data-theme="dark"] .card-cat.cat-regulasi { background: #0c4a6e; color: #bae6fd; }
+    [data-theme="dark"] .card-cat.cat-burn { background: #7f1d1d; color: #fecaca; }
+    [data-theme="dark"] .card-cat.cat-strategi { background: #14532d; color: #bbf7d0; }
+    [data-theme="dark"] .card-cat.cat-valuasi { background: #78350f; color: #fde68a; }
+    [data-theme="dark"] .card-cat.cat-laporan { background: #581c87; color: #e9d5ff; }
+
+    .card-source-row {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .card-source-name {
+      font-weight: 700;
+      color: var(--brand-accent);
+    }
+
+    .card-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.32;
+      margin-bottom: 0.65rem;
+      color: var(--text-primary);
+    }
+
+    .card-summary {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      margin-bottom: 1rem;
+      line-height: 1.55;
+    }
+
+    .card-takeaway-box {
+      background: var(--bg-tertiary);
+      border-left: 3px solid var(--brand-primary);
+      padding: 0.65rem 0.8rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.79rem;
+      color: var(--text-primary);
+      margin-bottom: 1.15rem;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .card-btn-detail {
+      background: var(--bg-accent-soft);
+      color: var(--brand-primary);
+      border: none;
+      padding: 0.45rem 0.8rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.79rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .card-btn-detail:hover {
+      background: var(--brand-primary);
+      color: #ffffff;
+    }
+
+    .card-actions-right {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .bookmark-btn {
+      background: transparent;
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      padding: 0.4rem 0.6rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+
+    .bookmark-btn.saved {
+      background: #fef3c7;
+      border-color: #f59e0b;
+      color: #b45309;
+      font-weight: 700;
+    }
+
+    .external-link {
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      padding: 0.4rem 0.65rem;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      transition: all 0.2s ease;
+    }
+
+    .external-link:hover {
+      border-color: var(--brand-accent);
+      color: var(--brand-accent);
+    }
+
+    /* Timeline Section */
+    .timeline-section {
+      padding: 2.25rem 0;
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+      background: var(--bg-secondary);
+    }
+
+    .timeline-list {
+      position: relative;
+      padding-left: 2rem;
+      margin-top: 1.5rem;
+      display: grid;
+      gap: 1.35rem;
+    }
+
+    .timeline-list::before {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 6px;
+      bottom: 6px;
+      width: 2px;
+      background: var(--border-strong);
+    }
+
+    .timeline-item {
+      position: relative;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.35rem;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -1.92rem;
+      top: 1.35rem;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--brand-accent);
+      border: 2px solid var(--bg-secondary);
+    }
+
+    .timeline-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--brand-accent);
+      margin-bottom: 0.25rem;
+    }
+
+    .timeline-item h4 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+
+    .timeline-item p {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    /* Conclusion Section */
+    .conclusion-section {
+      padding: 2.75rem 0;
+    }
+
+    .conclusion-wrapper {
+      background: var(--bg-secondary);
+      border: 2px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .conclusion-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border-color);
+      margin-bottom: 1.75rem;
+    }
+
+    .conclusion-header h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      font-weight: 800;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .pillar-card {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.35rem;
+    }
+
+    .pillar-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--brand-accent);
+      text-transform: uppercase;
+      margin-bottom: 0.35rem;
+    }
+
+    .pillar-card h4 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .pillar-card p {
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .final-verdict-box {
+      background: var(--bg-accent-soft);
+      border-left: 5px solid var(--brand-primary);
+      padding: 1.4rem 1.6rem;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    }
+
+    .final-verdict-box h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: var(--brand-primary);
+    }
+
+    .final-verdict-box p {
+      font-size: 0.92rem;
+      color: var(--text-primary);
+      line-height: 1.68;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 14, 23, 0.72);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      max-width: 740px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 2rem;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1.25rem;
+      right: 1.25rem;
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-color);
+      color: var(--text-primary);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .modal-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.55rem;
+      line-height: 1.25;
+      margin: 0.6rem 0 0.75rem;
+    }
+
+    .modal-meta {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 1.15rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .modal-body p {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+      margin-bottom: 1rem;
+    }
+
+    .modal-points {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1.35rem;
+      margin: 1rem 0 1.25rem;
+    }
+
+    .modal-points h5 {
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brand-primary);
+      margin-bottom: 0.6rem;
+    }
+
+    .modal-points ul {
+      padding-left: 1.2rem;
+      font-size: 0.88rem;
+      color: var(--text-primary);
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .video-embed-wrap {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: var(--radius-md);
+      margin: 1rem 0;
+      border: 1px solid var(--border-color);
+    }
+
+    .video-embed-wrap iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .modal-url-box {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      background: var(--bg-tertiary);
+      padding: 0.65rem 0.85rem;
+      border-radius: var(--radius-sm);
+      word-break: break-all;
+      color: var(--text-secondary);
+      margin-bottom: 1.2rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #111827;
+      color: #d1d5db;
+      padding: 2.25rem 0;
+      font-size: 0.84rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      background: #111827;
+      color: #ffffff;
+      padding: 0.75rem 1.2rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.84rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 200;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .news-grid { grid-template-columns: repeat(2, 1fr); }
+      .trajectory-bars { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 680px) {
+      .news-grid { grid-template-columns: 1fr; }
+      .pillars-grid { grid-template-columns: 1fr; }
+      .search-sort-row { grid-template-columns: 1fr; }
+      .metrics-panel { grid-template-columns: 1fr; }
+      .trajectory-bars { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Breaking News Ticker -->
+  <div class="ticker-bar">
+    <div class="ticker-label">SOROTAN FINTECH</div>
+    <div class="ticker-track">
+      <span class="ticker-item"><strong>JULI 2020:</strong> Varo Bank menjadi fintech konsumen pertama di AS yang meraih lisensi bank nasional resmi dari OCC.</span>
+      <span class="ticker-item"><strong>MEI 2022:</strong> Laporan Call Report Q1 mengungkap burn rate $84 juta dengan ekuitas tersisa $263 juta.</span>
+      <span class="ticker-item"><strong>MARET 2023:</strong> Varo menggalang $50 juta dengan penurunan valuasi 28% menjadi $1,8 miliar.</span>
+      <span class="ticker-item"><strong>APRIL 2025:</strong> Setelah suntikan modal $50 juta, Varo mencatat rugi $25,1 juta di Q1 2025 dengan penurunan simpanan 43%.</span>
+      <span class="ticker-item"><strong>FEBRUARI 2026:</strong> Varo mengamankan pendanaan penyelamat ("lifeline") senilai $123,9 juta untuk menjaga kelangsungan operasional.</span>
+      <!-- Duplicate for seamless loop -->
+      <span class="ticker-item"><strong>JULI 2020:</strong> Varo Bank menjadi fintech konsumen pertama di AS yang meraih lisensi bank nasional resmi dari OCC.</span>
+      <span class="ticker-item"><strong>MEI 2022:</strong> Laporan Call Report Q1 mengungkap burn rate $84 juta dengan ekuitas tersisa $263 juta.</span>
+      <span class="ticker-item"><strong>MARET 2023:</strong> Varo menggalang $50 juta dengan penurunan valuasi 28% menjadi $1,8 miliar.</span>
+      <span class="ticker-item"><strong>APRIL 2025:</strong> Setelah suntikan modal $50 juta, Varo mencatat rugi $25,1 juta di Q1 2025 dengan penurunan simpanan 43%.</span>
+      <span class="ticker-item"><strong>FEBRUARI 2026:</strong> Varo mengamankan pendanaan penyelamat ("lifeline") senilai $123,9 juta untuk menjaga kelangsungan operasional.</span>
+    </div>
+  </div>
+
+  <!-- Masthead Header -->
+  <header class="masthead">
+    <div class="container">
+      <div class="masthead-top">
+        <div class="edition-meta">EDISI KHUSUS PERBANKAN DIGITAL<br>KOMPILASI 15 SUMBER (2020–2026)</div>
+        <div class="brand-title">
+          <h1>FINTECH <span>INSIGHT</span></h1>
+          <div class="brand-subtitle">Portal Berita &amp; Analisis Perbankan Digital</div>
+        </div>
+        <div class="header-actions">
+          <button class="btn-icon" id="copyRefsBtn" title="Salin seluruh 15 tautan referensi">Salin 15 Referensi</button>
+          <button class="btn-icon" id="themeToggle" aria-label="Ubah Tema">Mode Gelap</button>
+        </div>
+      </div>
+      <nav class="nav-strip">
+        <ul class="nav-links">
+          <li><a href="#ringkasan-utama">Laporan Utama</a></li>
+          <li><a href="#grafik-keuangan">Lintasan Keuangan</a></li>
+          <li><a href="#direktori-berita">Direktori 15 Berita</a></li>
+          <li><a href="#linimasa">Linimasa 2020–2026</a></li>
+          <li><a href="#kesimpulan">Kesimpulan &amp; Analisis</a></li>
+        </ul>
+        <span class="nav-badge">15 Artikel &amp; Kajian Terverifikasi</span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="ringkasan-utama">
+    <div class="container">
+      <div class="hero-grid">
+        <article class="hero-main">
+          <div>
+            <div class="kicker"><span class="kicker-dot"></span> LAPORAN INVESTIGASI &amp; STUDI KASUS NEOBANK</div>
+            <h2>Paradoks Varo Bank: Pionir Lisensi Bank Nasional AS di Tengah Badai <em>Burn Rate</em> &amp; Tekanan Profitabilitas</h2>
+            <p class="hero-lead">
+              Sejak mencatat sejarah pada Juli 2020 sebagai fintech konsumen pertama di Amerika Serikat yang memperoleh piagam bank nasional (<em>national bank charter</em>) dari OCC, perjalanan Varo Bank menjadi cerminan paling nyata atas dilema bisnis neobank modern: struktur perlindungan nasabah paling aman, namun dibebani biaya kepatuhan dan akuisisi tinggi yang terus menggerus modal hingga membutuhkan suntikan penyelamat $123,9 juta pada 2026.
+            </p>
+          </div>
+          <div class="hero-cta-row">
+            <a href="#direktori-berita" class="btn-primary">Jelajahi 15 Sumber Berita</a>
+            <a href="#kesimpulan" class="btn-outline">Baca Kesimpulan Lengkap</a>
+          </div>
+        </article>
+
+        <div class="metrics-panel">
+          <div class="metric-card teal">
+            <span class="metric-tag">TONGGAK SEJARAH · JULI 2020</span>
+            <div class="metric-value">$100 Juta</div>
+            <p class="metric-desc">Biaya dan 3 tahun proses regulasi untuk meraih lisensi bank nasional pertama dari OCC &amp; FDIC.</p>
+          </div>
+          <div class="metric-card danger">
+            <span class="metric-tag">KRISIS BURN RATE · Q1 2022</span>
+            <div class="metric-value">$84 Juta</div>
+            <p class="metric-desc">Rugi bersih kuartalan terhadap ekuitas $263 juta, memicu peringatan risiko kehabisan dana akhir 2022.</p>
+          </div>
+          <div class="metric-card gold">
+            <span class="metric-tag">TEKANAN SIMPANAN · Q1 2025</span>
+            <div class="metric-value">-43% YoY</div>
+            <p class="metric-desc">Penurunan total simpanan nasabah menjadi ~$215 juta disertai rugi $25,1 juta pasca suntikan $50 juta.</p>
+          </div>
+          <div class="metric-card">
+            <span class="metric-tag">DANA PENYELAMAT · FEB 2026</span>
+            <div class="metric-value">$123,9 Juta</div>
+            <p class="metric-desc">Pendanaan darurat (<em>lifeline</em>) setelah rugi bersih $91,7 juta sepanjang tahun 2025.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Financial Trajectory Overview -->
+  <section class="chart-section" id="grafik-keuangan">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h3>Lintasan Valuasi, Kerugian, dan Modal Varo Bank (2020–2026)</h3>
+          <p>Sintesis indikator finansial utama berdasarkan laporan Call Report, liputan media industri, dan analisis fintech.</p>
+        </div>
+      </div>
+      <div class="chart-box">
+        <div class="trajectory-bars">
+          <div class="t-col">
+            <div class="t-year">2020 · Ekspansi</div>
+            <div class="t-stat">Lisensi OCC &amp; Seri D $241 Jt</div>
+            <div class="t-bar-wrap"><div class="t-bar-fill" style="width: 45%; background: var(--brand-teal);"></div></div>
+            <p class="t-note">Menjadi bank nasional resmi dengan syarat modal minimum FDIC $104,4 juta dan 2+ juta akun.</p>
+          </div>
+          <div class="t-col">
+            <div class="t-year">2021–2022 · Puncak &amp; Burn</div>
+            <div class="t-stat">Valuasi $2,5 M → Rugi $84 Jt/Q1</div>
+            <div class="t-bar-wrap"><div class="t-bar-fill" style="width: 100%; background: var(--brand-accent);"></div></div>
+            <p class="t-note">Belanja iklan Super Bowl &amp; gaji tinggi memicu ancaman kehabisan dana; 98% pendapatan dari <em>interchange</em>.</p>
+          </div>
+          <div class="t-col">
+            <div class="t-year">2023 · Koreksi &amp; Efisiensi</div>
+            <div class="t-stat">Valuasi $1,8 M (-28%)</div>
+            <div class="t-bar-wrap"><div class="t-bar-fill" style="width: 72%; background: var(--brand-gold);"></div></div>
+            <p class="t-note">PHK 75 staf, pangkas pemasaran, luncurkan Zelle &amp; Varo Tech; rugi Q4 2022 turun menjadi $32,5 juta.</p>
+          </div>
+          <div class="t-col">
+            <div class="t-year">2024–2025 · Tekanan Kepatuhan</div>
+            <div class="t-stat">Rugi Q1 2025 $25,1 Jt</div>
+            <div class="t-bar-wrap"><div class="t-bar-fill" style="width: 60%; background: var(--brand-accent);"></div></div>
+            <p class="t-note">Perintah perbaikan AML FDIC (Okt 2024), pergantian CEO ke Gavin Michael, simpanan menyusut 43% ke $215 juta.</p>
+          </div>
+          <div class="t-col">
+            <div class="t-year">2026 · Suntikan Lifeline</div>
+            <div class="t-stat">Modal Baru $123,9 Juta</div>
+            <p class="t-note">Mengamankan perpanjangan napas operasional di tengah bunga tabungan 5% APY &amp; rugi 2025 sebesar $91,7 juta.</p>
+            <div class="t-bar-wrap"><div class="t-bar-fill" style="width: 52%; background: var(--brand-primary);"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Directory of 15 Links -->
+  <section class="directory-section" id="direktori-berita">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h3>Direktori Komprehensif 15 Berita &amp; Analisis Varo Bank</h3>
+          <p>Klik <strong>Baca Ringkasan</strong> untuk melihat intisari lengkap atau <strong>Buka Tautan</strong> untuk menuju sumber asli.</p>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="search-sort-row">
+          <input type="text" id="searchInput" class="search-input" placeholder="Cari judul berita, media (Banking Dive, TechCrunch, Jason Mikula...), tahun, atau topik..." />
+          <select id="yearFilter" class="select-control" aria-label="Filter Tahun">
+            <option value="ALL">Semua Tahun</option>
+            <option value="2020">2020 (Lisensi OCC)</option>
+            <option value="2022">2022 (Krisis Burn Rate)</option>
+            <option value="2023">2023 (Efisiensi &amp; Down-Round)</option>
+            <option value="2025">2025 (Kerugian &amp; Simpanan)</option>
+            <option value="2026">2026 (Lifeline &amp; Review)</option>
+          </select>
+          <select id="sortSelect" class="select-control" aria-label="Urutkan Berita">
+            <option value="ORIGINAL">Urutan Tugas (#01 – #15)</option>
+            <option value="CHRONO_ASC">Kronologis (2020 → 2026)</option>
+            <option value="CHRONO_DESC">Terbaru (2026 → 2020)</option>
+          </select>
+          <button class="btn-icon" id="savedFilterBtn">Tersimpan (<span id="savedCount">0</span>)</button>
+        </div>
+
+        <div class="filter-pills" id="categoryPills">
+          <button class="pill-btn active" data-cat="ALL">Semua Topik (15)</button>
+          <button class="pill-btn" data-cat="Lisensi & Regulasi">Lisensi &amp; Regulasi</button>
+          <button class="pill-btn" data-cat="Krisis Burn Rate">Krisis Burn Rate</button>
+          <button class="pill-btn" data-cat="Strategi & Efisiensi">Strategi &amp; Efisiensi</button>
+          <button class="pill-btn" data-cat="Valuasi & Pendanaan">Valuasi &amp; Pendanaan</button>
+          <button class="pill-btn" data-cat="Laporan Keuangan & Kepatuhan">Laporan Keuangan &amp; Kepatuhan</button>
+        </div>
+      </div>
+
+      <div class="results-meta">
+        <span id="resultsCounter">Menampilkan 15 dari 15 sumber berita</span>
+        <button id="resetFiltersBtn" style="background:none;border:none;color:var(--brand-accent);font-weight:700;cursor:pointer;font-size:0.82rem;display:none;">Atur Ulang Filter</button>
+      </div>
+
+      <div class="news-grid" id="newsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Chronological Timeline -->
+  <section class="timeline-section" id="linimasa">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h3>Linimasa Evolusi Varo Bank (2020–2026)</h3>
+          <p>Rekonstruksi kronologis dari seluruh 15 tautan berita, laporan regulasi, dan kajian analis fintech.</p>
+        </div>
+      </div>
+
+      <div class="timeline-list">
+        <div class="timeline-item">
+          <div class="timeline-date">31 JULI – 3 AGUSTUS 2020 · SUMBER #05 &amp; #06</div>
+          <h4>Fintech Konsumen Pertama Peraih Lisensi Bank Nasional AS</h4>
+          <p>Setelah proses regulasi 3 tahun senilai ~$100 juta, Varo memperoleh persetujuan OCC, FDIC, dan The Fed untuk beroperasi sebagai Varo Bank, N.A. dengan modal minimum $104,4 juta dan dukungan pendanaan Seri D $241 juta.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">MEI – JUNI 2022 · SUMBER #01, #02, #03 &amp; #04</div>
+          <h4>Peringatan Krisis Modal &amp; Debat Masa Depan Neobank</h4>
+          <p>Laporan Call Report Q1 2022 menunjukkan kerugian $84 juta terhadap ekuitas $263 juta akibat belanja pemasaran $38 juta dan gaji $32 juta, sementara 98% pendapatan masih bergantung pada <em>interchange</em>. Pengamat menilai model neobank menghadapi ujian seleksi alam.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">JANUARI – MARET 2023 · SUMBER #07, #11 &amp; #12</div>
+          <h4>Pemangkasan Burn Rate, Down-Round Valuasi 28%, dan Ujian Runtuhnya SVB</h4>
+          <p>Varo memangkas anggaran pemasaran tahunan dari $123,3 juta menjadi $84,5 juta, melakukan PHK 75 karyawan, menggalang $50 juta dengan valuasi turun ke $1,8 miliar, dan menonjolkan perlindungan FDIC langsung saat krisis Silicon Valley Bank.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">APRIL 2025 · SUMBER #08, #13, #14 &amp; #15</div>
+          <h4>Simpanan Anjlok 43% &amp; Setengah Suntikan Modal $50 Juta Terbakar di Q1 2025</h4>
+          <p>Varo mencatat kerugian Q1 2025 sebesar $25,1 juta—menghabiskan separuh suntikan modal induk sebesar $50 juta hanya dalam satu kuartal—diiringi penyusutan simpanan nasabah menjadi ~$215 juta dan tingginya beban operasional non-bunga.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">FEBRUARI – MARET 2026 · SUMBER #09 &amp; #10</div>
+          <h4>Pendanaan "Lifeline" $123,9 Juta &amp; Evaluasi Keberlanjutan Bisnis</h4>
+          <p>Di bawah CEO baru Gavin Michael pasca mundurnya pendiri Colin Walsh (Nov 2024) dan perintah perbaikan AML dari FDIC, Varo mengamankan modal penyelamat $123,9 juta setelah rugi $91,7 juta pada 2025, mempertahankan bunga tabungan 5% APY dengan rata-rata saldo ~$30 per akun.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comprehensive Conclusion Section -->
+  <section class="conclusion-section" id="kesimpulan">
+    <div class="container">
+      <div class="conclusion-wrapper">
+        <div class="conclusion-header">
+          <div>
+            <div class="kicker"><span class="kicker-dot"></span> SINTESIS AKADEMIK &amp; ANALISIS INDUSTRI</div>
+            <h3>Kesimpulan Utama dari 15 Sumber Berita Varo Bank</h3>
+          </div>
+          <button class="btn-primary" id="copyConclusionBtn">Salin Teks Kesimpulan</button>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-num">Pilar 01 · Struktur Regulasi</div>
+            <h4>Keunggulan Keamanan Lisensi Bank Nasional</h4>
+            <p>
+              Keberhasilan Varo meraih piagam bank nasional pertama dari OCC (2020) menjadikannya neobank konsumen dengan struktur keamanan terbaik di AS karena simpanan dijamin langsung oleh FDIC tanpa bank perantara. Namun, status bank penuh mewajibkan cadangan modal besar, infrastruktur kepatuhan ketat (termasuk pembenahan program anti-pencucian uang/AML atas teguran FDIC 2024), serta biaya tetap yang jauh lebih tinggi dibanding aplikasi fintech berbasis kemitraan.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-num">Pilar 02 · Model Bisnis &amp; Pendapatan</div>
+            <h4>Ketergantungan Interchange &amp; Rendahnya Saldo Simpanan</h4>
+            <p>
+              Meskipun berhasil menghimpun lebih dari 7 juta akun, mayoritas nasabah Varo merupakan segmen berpenghasilan menengah ke bawah dengan rata-rata simpanan sangat kecil (~$30 per akun pada 2025–2026) dan penurunan total deposit hingga 43%. Akibatnya, Varo belum mampu mengoptimalkan pendapatan bunga pinjaman dari neraca sendiri dan masih sangat bergantung pada komisi transaksi kartu debit (<em>interchange fee</em>), sehingga pendapatan tidak sebanding dengan beban operasional.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-num">Pilar 03 · Dinamika Permodalan &amp; Valuasi</div>
+            <h4>Dari Euforia Valuasi $2,5 Miliar ke Suntikan "Lifeline"</h4>
+            <p>
+              Tingginya <em>burn rate</em> ($84 juta pada Q1 2022) memaksa Varo beralih dari strategi pertumbuhan agresif (seperti iklan Super Bowl) ke efisiensi ketat: pemangkasan anggaran pemasaran, PHK, dan fokus pada nasabah utama (<em>primary bank relationship</em>). Meski kerugian sempat menyempit, tekanan makro dan tingginya biaya teknologi memicu koreksi valuasi ke $1,8 miliar (2023), pembakaran cepat suntikan modal $50 juta (Q1 2025), hingga bergantung pada pendanaan penyelamat $123,9 juta pada Februari 2026.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-num">Pilar 04 · Implikasi Industri Neobank</div>
+            <h4>Pelajaran Strategis bagi Perbankan Digital Global</h4>
+            <p>
+              Kasus Varo membuktikan bahwa memiliki lisensi perbankan saja bukan jaminan profitabilitas otomatis. Tanpa diversifikasi produk kredit yang menghasilkan margin bunga bersih (<em>Net Interest Margin</em>) sehat serta basis simpanan inti (<em>core deposits</em>) yang kuat, neobank berlisensi menghadapi risiko terjepit di antara tingginya standar pengawasan regulator dan ketatnya persaingan suku bunga simpanan (5,00% APY) demi mempertahankan nasabah.
+            </p>
+          </div>
+        </div>
+
+        <div class="final-verdict-box" id="conclusionText">
+          <h4>Intisari Kesimpulan Akhir</h4>
+          <p>
+            Berdasarkan sintesis ke-15 sumber berita dan laporan analisis dari tahun 2020 hingga 2026, <strong>Varo Bank merepresentasikan paradoks terbesar dalam evolusi perbankan digital</strong>: secara struktural dan regulasi ia merupakan neobank paling aman dan sah di Amerika Serikat berkat lisensi bank nasional OCC serta asuransi FDIC langsung, namun secara fundamental bisnis ia menghadapi perjuangan panjang untuk mencapai titik impas (<em>profitability</em>). Upaya efisiensi biaya, pergeseran strategi menuju hubungan perbankan utama, pergantian kepemimpinan, hingga suntikan modal penyelamat sebesar $123,9 juta pada awal 2026 menunjukkan bahwa tantangan utama Varo bukan lagi pada akuisisi pengguna maupun perizinan, melainkan kemampuan memonetisasi jutaan akun bersaldo kecil menjadi pendapatan kredit yang berkelanjutan sebelum cadangan modal kembali tergerus.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>FINTECH INSIGHT</strong> — Portal Berita &amp; Kompilasi Analisis Studi Kasus Varo Bank (15 Referensi Terkurasi)
+      </div>
+      <div>
+        Siap di-hosting di GitHub Pages / Vercel · Standar HTML5 Statis Mandiri
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="closeModalBtn" aria-label="Tutup">&times;</button>
+      <div id="modalBadgeRow" style="display:flex;gap:0.5rem;align-items:center;"></div>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <div class="modal-meta" id="modalMeta"></div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-url-box" id="modalUrlBox"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+        <button class="btn-outline" id="modalBookmarkBtn">Simpan Artikel</button>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" id="modalExternalBtn">Kunjungi Sumber Asli &nearr;</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Tersalin ke papan klip!</div>
+
+  <script>
+    const ARTICLES = [
+      {
+        id: 1,
+        num: "#01",
+        year: "2022",
+        chronoOrder: 3,
+        category: "Krisis Burn Rate",
+        catClass: "cat-burn",
+        source: "Banking Dive",
+        author: "Anna Hrushka",
+        date: "31 Mei 2022",
+        title: "Varo Bank could run out of funds by year-end, filing shows",
+        url: "https://www.bankingdive.com/news/varo-bank-could-run-out-of-funds-by-year-end-filing-shows/624628/",
+        summary: "Laporan keuangan Call Report Q1 2022 mengungkap Varo Bank mengalami tingkat pembakaran kas (burn rate) sebesar $84 juta dengan sisa ekuitas $263 juta, memicu kekhawatiran dana dapat habis sebelum akhir tahun tanpa pemangkasan biaya drastis.",
+        takeaway: "98% dari $22,5 juta pendapatan Q1 berasal dari interchange & biaya transaksi, sementara belanja pemasaran mencapai $38 juta dan gaji $32 juta.",
+        points: [
+          "Ekuitas Varo pada akhir Q1 2022 tercatat $263 juta setelah menggalang $510 juta pada valuasi $2,5 miliar di tahun sebelumnya.",
+          "Jumlah karyawan dipangkas dari 833 menjadi 768 orang untuk menekan beban gaji kuartalan sebesar $32 juta.",
+          "CEO Colin Walsh membantah kebutuhan penggalangan dana baru dan menyebut burn rate sebagai investasi variabel yang dapat dikendalikan.",
+          "Analis Jason Mikula menyoroti lemahnya portofolio pinjaman ($9,4 juta kartu kredit terjamin & $3,6 juta pinjaman bergulir) meski telah menghabiskan ~$100 juta untuk lisensi bank."
+        ]
+      },
+      {
+        id: 2,
+        num: "#02",
+        year: "2022",
+        chronoOrder: 4,
+        category: "Krisis Burn Rate",
+        catClass: "cat-burn",
+        source: "Fintech Business Weekly (Substack)",
+        author: "Jason Mikula",
+        date: "Mei – Juni 2022",
+        title: "Varo, First Chartered Neobank, Could Run Out of Money By Year End",
+        url: "https://fintechbusinessweekly.substack.com/p/varo-first-chartered-neobank-could",
+        summary: "Analisis mendalam Jason Mikula terhadap Call Report Q1 2022 Varo Bank yang membedah ketidakseimbangan antara biaya operasional/pemasaran yang membengkak dengan pendapatan berbasis interchange.",
+        takeaway: "Jika terpaksa mencari pendanaan baru di tengah koreksi pasar fintech 2022, valuasi Varo berisiko anjlok dari $2,5 miliar menjadi sekitar $450 juta.",
+        points: [
+          "Membedah struktur laporan regulasi FDIC Call Report Varo Bank secara rinci per pos biaya dan pendapatan.",
+          "Meskipun Varo menambah 2,7 juta akun baru sepanjang 2021 berkat belanja pemasaran besar, tingkat keaktifan dan saldo nasabah masih rendah.",
+          "Menyoroti posisi tawar Varo yang lemah jika harus menggalang modal baru akibat persyaratan rasio kecukupan modal minimum dari regulator."
+        ]
+      },
+      {
+        id: 3,
+        num: "#03",
+        year: "2022",
+        chronoOrder: 5,
+        category: "Krisis Burn Rate",
+        catClass: "cat-burn",
+        source: "Business Insider",
+        author: "Tim Redaksi Fintech",
+        date: "Juni 2022",
+        title: "Varo Bank may run out of funds by year-end",
+        url: "https://www.businessinsider.com/varo-bank-may-run-out-of-funds-2022-6",
+        summary: "Liputan arus utama mengenai sorotan tajam investor dan pengamat perbankan terhadap laju kerugian $84 juta per kuartal yang dialami Varo Bank di tengah perubahan iklim pendanaan modal ventura 2022.",
+        takeaway: "Kasus Varo menjadi simbol berakhirnya era 'pertumbuhan tanpa batas' (growth-at-all-costs) bagi neobank di Amerika Serikat.",
+        points: [
+          "Menyoroti kontras tajam antara valuasi puncak $2,5 miliar pada 2021 dengan tekanan likuiditas operasional pada pertengahan 2022.",
+          "Menunjukkan bagaimana kenaikan suku bunga dan pengetatan modal memaksa bank digital memprioritaskan efisiensi unit ekonomi."
+        ]
+      },
+      {
+        id: 4,
+        num: "#04",
+        year: "2022",
+        chronoOrder: 6,
+        category: "Strategi & Efisiensi",
+        catClass: "cat-strategi",
+        source: "The Finanser (Chris Skinner)",
+        author: "Chris Skinner",
+        date: "27 Juni 2022",
+        title: "The neobank era is just beginning",
+        url: "https://thefinanser.com/2022/06/the-neobank-era-is-just-beginning",
+        summary: "Esai analisis industri oleh pakar perbankan global Chris Skinner yang menanggapi krisis Varo Bank, Dave, dan MoneyLion, serta berargumen bahwa seleksi alam pasar tidak berarti berakhirnya era neobank.",
+        takeaway: "Kurang dari 5% dari ~400 neobank global mencapai profitabilitas pada 2022, namun neobank unggul jauh pada biaya akuisisi nasabah ($5–$15 vs $150–$350 di bank tradisional).",
+        points: [
+          "Mengutip data kerugian Varo ($32 juta gaji & $38 juta pemasaran di Q1 2022) sebagai bagian dari fase penyaringan pasar saat resesi.",
+          "Menjelaskan keunggulan struktur biaya neobank ($10–$60/tahun per akun) dibanding bank konvensional ($150–$300/tahun) yang terbebani jaringan kantor cabang.",
+          "Memprediksi bahwa hanya neobank terkuat dengan diversifikasi pendapatan (seperti NuBank dan Starling) yang akan mendominasi masa depan perbankan."
+        ]
+      },
+      {
+        id: 5,
+        num: "#05",
+        year: "2020",
+        chronoOrder: 1,
+        category: "Lisensi & Regulasi",
+        catClass: "cat-regulasi",
+        source: "Banking Dive",
+        author: "Anna Hrushka",
+        date: "31 Juli 2020",
+        title: "Varo becomes first challenger bank to get national charter from OCC",
+        url: "https://www.bankingdive.com/news/varo-first-challenger-bank-charter-occ/582686/",
+        summary: "Berita bersejarah pengesahan Varo Money menjadi Varo Bank, N.A. setelah memperoleh persetujuan penuh dari OCC, FDIC, dan Federal Reserve melalui proses selama tiga tahun.",
+        takeaway: "Proses perizinan memakan biaya hampir $100 juta dan mewajibkan modal awal FDIC minimal $104,4 juta sebelum beroperasi penuh.",
+        points: [
+          "Varo menggalang $241 juta pada putaran Seri D (total pendanaan $419,4 juta) yang dipimpin Gallatin Point Capital, Progressive Insurance, dan The Rise Fund.",
+          "Lisensi nasional memungkinkan Varo menghimpun simpanan secara mandiri tanpa bergantung pada bank mitra (The Bancorp Bank) dan bermigrasi ke sistem inti Temenos 24.",
+          "Membuka jalan bagi Varo untuk menawarkan kartu kredit, pinjaman personal, dan rekening bersama secara nasional di bawah satu kerangka regulasi federal."
+        ]
+      },
+      {
+        id: 6,
+        num: "#06",
+        year: "2020",
+        chronoOrder: 2,
+        category: "Lisensi & Regulasi",
+        catClass: "cat-regulasi",
+        source: "TechCrunch",
+        author: "Sarah Perez",
+        date: "3 Agustus 2020",
+        title: "Mobile banking startup Varo is becoming a real bank",
+        url: "https://techcrunch.com/2020/08/03/mobile-banking-startup-varo-is-becoming-a-real-bank/",
+        summary: "Ulasan transformasi aplikasi mobile banking Varo menjadi bank nasional penuh yang melayani lebih dari 2 juta akun tanpa kantor cabang fisik, mengungguli pesaing seperti Square dan SoFi.",
+        takeaway: "Menawarkan rekening bebas biaya bulanan, tabungan berbunga tinggi, dan akses gratis ke 55.000+ ATM Allpoint di seluruh dunia.",
+        points: [
+          "Didirikan pada 2015 dan diluncurkan pada 2017 untuk menyasar generasi muda serta pekerja yang kurang terlayani bank tradisional.",
+          "Membandingkan langkah strategis Varo dengan Square (izin asuransi simpanan FDIC Maret 2020) dan SoFi (pengajuan piagam OCC Juli 2020).",
+          "CEO Colin Walsh menegaskan status bank penuh memberi kebebasan inovasi kredit yang terjangkau di tengah tekanan ekonomi pandemi COVID-19."
+        ]
+      },
+      {
+        id: 7,
+        num: "#07",
+        year: "2023",
+        chronoOrder: 9,
+        category: "Strategi & Efisiensi",
+        catClass: "cat-strategi",
+        source: "The Financial Brand",
+        author: "Jim Marous",
+        date: "27 Maret 2023",
+        title: "How Varo Is Navigating Economic Uncertainty and Bank Collapses",
+        url: "https://thefinancialbrand.com/news/fintech-banking/how-varo-bank-will-survive-despite-recent-banking-collapses-160043",
+        summary: "Wawancara eksklusif CEO Colin Walsh pasca keruntuhan Silicon Valley Bank (SVB) dan Signature Bank pada Maret 2023, menjelaskan ketahanan model bank berlisensi Varo di tengah krisis kepercayaan perbankan.",
+        takeaway: "Status anggota langsung FDIC dan pengawasan OCC menjadi pembeda utama Varo dibanding fintech non-bank saat nasabah mencari keamanan dana.",
+        points: [
+          "Varo telah melampaui 7 juta akun dengan fokus membangun hubungan perbankan utama dan produk pinjaman jangka pendek berisiko terukur.",
+          "Mengalihkan akuisisi nasabah dari pemasaran berbiaya mahal ke pertumbuhan organik, program referral, kemitraan, dan media sosial.",
+          "Colin Walsh menolak opsi akuisisi oleh bank tradisional dan membuka peluang Varo menjadi konsolidator di masa depan."
+        ]
+      },
+      {
+        id: 8,
+        num: "#08",
+        year: "2025",
+        chronoOrder: 10,
+        category: "Laporan Keuangan & Kepatuhan",
+        catClass: "cat-laporan",
+        source: "American Banker",
+        author: "Redaksi Perbankan",
+        date: "April 2025",
+        title: "Neobank Varo's losses deepen as deposits are cut in half",
+        url: "https://www.americanbanker.com/news/neobank-varos-losses-deepen-as-deposits-are-cut-in-half",
+        summary: "Laporan kinerja keuangan Varo Bank pada 2025 yang menyoroti pelebaran kerugian kuartalan bersamaan dengan menyusutnya saldo simpanan nasabah hingga hampir setengahnya dibanding tahun sebelumnya.",
+        takeaway: "Penurunan simpanan secara tajam mempersempit ruang Varo untuk menghasilkan pendapatan bunga bersih dari dana pihak ketiga.",
+        points: [
+          "Kerugian bersih Q1 2025 melebar menjadi $25,1 juta dibandingkan $16,3 juta pada periode yang sama tahun sebelumnya.",
+          "Total simpanan nasabah turun drastis hingga kisaran $215 juta (merosot 43% secara tahunan), menandakan tantangan retensi dana nasabah."
+        ]
+      },
+      {
+        id: 9,
+        num: "#09",
+        year: "2026",
+        chronoOrder: 14,
+        category: "Valuasi & Pendanaan",
+        catClass: "cat-valuasi",
+        source: "LinkedIn · Jason Mikula",
+        author: "Jason Mikula",
+        date: "Februari 2026",
+        title: "Varo Bank gets a $123.9 million lifeline",
+        url: "https://www.linkedin.com/posts/jasonmikula_varo-bank-gets-a-1239-million-life-line-activity-7424462098551865344-vujM",
+        summary: "Ulasan analis industri fintech Jason Mikula mengenai suntikan modal darurat ('lifeline') senilai $123,9 juta yang diterima Varo Bank pada Februari 2026 untuk menopang permodalan setelah kerugian besar sepanjang 2025.",
+        takeaway: "Pendanaan $123,9 juta membeli waktu tambahan bagi manajemen baru Varo untuk membenahi efisiensi dan kepatuhan regulasi.",
+        points: [
+          "Suntikan modal masuk setelah Varo membukukan kerugian bersih tahunan sebesar $91,7 juta sepanjang tahun 2025.",
+          "Menunjukkan dukungan investor eksisting untuk menyelamatkan aset lisensi bank nasional Varo agar tetap memenuhi rasio kecukupan modal regulator."
+        ]
+      },
+      {
+        id: 10,
+        num: "#10",
+        year: "2026",
+        chronoOrder: 15,
+        category: "Laporan Keuangan & Kepatuhan",
+        catClass: "cat-laporan",
+        source: "YouTube · Jono Finds",
+        author: "Jono Finds",
+        date: "28 Maret 2026",
+        title: "Varo Review: The Safest Neobank That Might Not Survive",
+        url: "https://www.youtube.com/watch?v=4ZQsTYJ_O_Q",
+        isVideo: true,
+        youtubeId: "4ZQsTYJ_O_Q",
+        summary: "Video investigasi mendalam yang mengulas paradoks Varo Bank di tahun 2026: memiliki perlindungan nasabah paling aman (piagam OCC, asuransi FDIC langsung, bunga tabungan 5% APY) namun dibayangi kerapuhan finansial dan sanksi kepatuhan.",
+        takeaway: "Dengan 7 juta akun dan total simpanan $211 juta, rata-rata saldo per nasabah Varo hanya sekitar $30 (jauh di bawah rata-rata Chime ~$900).",
+        points: [
+          "Produk unggulan kompetitif: bunga tabungan 5,00% APY hingga $5.000 tanpa biaya bulanan, Varo Advance hingga $500, dan kartu kredit terjamin Varo Believe.",
+          "Oktober 2024: FDIC menerbitkan perintah persetujuan (consent order) karena program Anti-Pencucian Uang (AML) Varo dinilai tidak aman dan kurang pengawasan dewan.",
+          "November 2024: Pendiri sekaligus CEO Colin Walsh mengundurkan diri dan digantikan oleh Gavin Michael.",
+          "Februari 2026: Mengamankan dana penyelamat $123,9 juta setelah rugi $91,7 juta di tahun 2025; struktur simpanan nasabah tetap terlindungi penuh oleh FDIC."
+        ]
+      },
+      {
+        id: 11,
+        num: "#11",
+        year: "2023",
+        chronoOrder: 7,
+        category: "Strategi & Efisiensi",
+        catClass: "cat-strategi",
+        source: "Banking Dive",
+        author: "Anna Hrushka",
+        date: "31 Januari 2023",
+        title: "Varo slows burn rate, shifts marketing strategy",
+        url: "https://www.bankingdive.com/news/varo-bank-slows-burn-rate-marketing-strategy-shift-neobank-digital-banking-colin-walsh/641629/",
+        summary: "Varo berhasil memperlambat laju pembakaran kas pada akhir 2022 melalui pemangkasan anggaran iklan besar-besaran, pengurangan tenaga kerja, dan pergeseran fokus dari jumlah pengguna ke nasabah yang menjadikan Varo bank utama.",
+        takeaway: "Rugi bersih Q4 2022 turun 63% YoY menjadi $32,5 juta (dari $88,1 juta di Q4 2021), sementara biaya pemasaran tahunan dipangkas dari $123,3 juta ke $84,5 juta.",
+        points: [
+          "Rugi bersih setahun penuh 2022 menyusut menjadi $236,5 juta dibandingkan $265,5 juta pada 2021, dengan ekuitas akhir tahun $148,7 juta.",
+          "Melakukan PHK 75 karyawan pada Juli 2022 sehingga jumlah pegawai turun dari 833 menjadi 576 orang.",
+          "Membentuk unit Varo Tech serta meluncurkan integrasi pembayaran Zelle dan menaikkan limit Varo Advance dari $100 menjadi $250."
+        ]
+      },
+      {
+        id: 12,
+        num: "#12",
+        year: "2023",
+        chronoOrder: 8,
+        category: "Valuasi & Pendanaan",
+        catClass: "cat-valuasi",
+        source: "FinTech Futures",
+        author: "Alex Pugh",
+        date: "5 Maret 2023",
+        title: "US challenger Varo Bank reportedly raising funds at reduced valuation",
+        url: "https://www.fintechfutures.com/bankingtech/us-challenger-varo-bank-reportedly-raising-funds-at-reduced-valuation",
+        summary: "Varo Bank menggalang pendanaan baru sebesar $50 juta dengan valuasi yang dipangkas 28% menjadi $1,8 miliar, turun dari puncak valuasi $2,5 miliar pada putaran Seri E September 2021.",
+        takeaway: "Firma ekuitas swasta Warburg Pincus berkomitmen menyuntikkan $25 juta dari total putaran $50 juta tersebut.",
+        points: [
+          "Berdasarkan term sheet akhir Januari 2023, Warburg Pincus juga menerima alokasi saham tambahan senilai $3,125 juta.",
+          "Mencerminkan penyesuaian valuasi realistis di sektor perbankan digital AS pasca lonjakan valuasi fintech era pandemi."
+        ]
+      },
+      {
+        id: 13,
+        num: "#13",
+        year: "2025",
+        chronoOrder: 11,
+        category: "Laporan Keuangan & Kepatuhan",
+        catClass: "cat-laporan",
+        source: "LinkedIn · Jason Mikula",
+        author: "Jason Mikula",
+        date: "2025",
+        title: "Varo Bank's latest call report shows losses...",
+        url: "https://www.linkedin.com/posts/jasonmikula_varo-banks-latest-call-report-shows-losses-activity-7357036532668456961-jSDI",
+        summary: "Bedah data laporan keuangan Call Report Varo Bank tahun 2025 oleh Jason Mikula yang menyoroti berlanjutnya tren kerugian operasional dan tekanan biaya kepatuhan regulasi.",
+        takeaway: "Beban non-bunga (teknologi, pemrosesan, kepatuhan, dan pemasaran) tetap jauh melampaui pendapatan bunga dan komisi yang dihasilkan.",
+        points: [
+          "Menggarisbawahi kesenjangan antara pertumbuhan jumlah akun terdaftar dengan kemampuan menghasilkan laba bersih per kuartal.",
+          "Menunjukkan perlunya injeksi modal berkelanjutan apabila rasio efisiensi biaya tidak segera membaik."
+        ]
+      },
+      {
+        id: 14,
+        num: "#14",
+        year: "2025",
+        chronoOrder: 12,
+        category: "Laporan Keuangan & Kepatuhan",
+        catClass: "cat-laporan",
+        source: "The Bank Slate",
+        author: "Paul Davis",
+        date: "April 2025",
+        title: "Varo Bank loses $25 million in 1Q after capital infusion",
+        url: "https://www.thebankslate.com/2025/04/varo-bank-loses-25-million-in-1q-after-capital-infusion/",
+        summary: "Hanya dalam satu kuartal setelah menerima suntikan modal $50 juta dari perusahaan induknya pada awal 2025, Varo Bank langsung membukukan kerugian $25,1 juta pada Q1 2025.",
+        takeaway: "Separuh dari modal baru $50 juta langsung terpakai dalam tiga bulan pertama 2025, sementara beban non-bunga naik 14% YoY menjadi $59,4 juta.",
+        points: [
+          "Bank beraset $355 juta di Draper, Utah ini mencatat kenaikan kerugian dari $16,3 juta (Q1 2024) menjadi $25,1 juta (Q1 2025).",
+          "Beban non-bunga lainnya (pemrosesan, teknologi, pemasaran, pihak ketiga) melonjak ke $36,6 juta, ditambah pencadangan kerugian kredit (loan-loss provision) $3,5 juta.",
+          "Total simpanan nasabah turun 43% secara tahunan menjadi $215 juta."
+        ]
+      },
+      {
+        id: 15,
+        num: "#15",
+        year: "2025",
+        chronoOrder: 13,
+        category: "Krisis Burn Rate",
+        catClass: "cat-burn",
+        source: "Fintech Business Weekly (Substack)",
+        author: "Jason Mikula",
+        date: "April 2025",
+        title: "Varo Raised $50M — And Already Burnt Half of It",
+        url: "https://fintechbusinessweekly.substack.com/p/varo-raised-50m-already-burnt-half",
+        summary: "Analisis kritis Jason Mikula atas kinerja Q1 2025 Varo Bank yang mempertanyakan keberlanjutan ekonomi unit Varo setelah suntikan dana $50 juta langsung tergerus $25,1 juta dalam satu kuartal.",
+        takeaway: "Kombinasi menyusutnya simpanan (-43% YoY) dan tingginya biaya operasional membuat Varo tetap berada dalam siklus ketergantungan modal eksternal.",
+        points: [
+          "Membedah kontradiksi antara klaim investasi efisiensi operasional dengan kenyataan melonjaknya beban non-bunga di laporan Call Report Q1 2025.",
+          "Menjadi peringatan awal sebelum akhirnya Varo membutuhkan suntikan dana penyelamat lebih besar ($123,9 juta) pada Februari 2026."
+        ]
+      }
+    ];
+
+    let savedIds = JSON.parse(localStorage.getItem('varo_saved_articles') || '[]');
+    let activeCategory = 'ALL';
+    let showSavedOnly = false;
+
+    const newsGrid = document.getElementById('newsGrid');
+    const searchInput = document.getElementById('searchInput');
+    const yearFilter = document.getElementById('yearFilter');
+    const sortSelect = document.getElementById('sortSelect');
+    const savedFilterBtn = document.getElementById('savedFilterBtn');
+    const savedCountEl = document.getElementById('savedCount');
+    const resultsCounter = document.getElementById('resultsCounter');
+    const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+    const toastEl = document.getElementById('toast');
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      setTimeout(() => toastEl.classList.remove('show'), 2600);
+    }
+
+    function updateSavedCount() {
+      savedCountEl.textContent = savedIds.length;
+    }
+
+    function toggleBookmark(id) {
+      if (savedIds.includes(id)) {
+        savedIds = savedIds.filter(item => item !== id);
+        showToast('Dihapus dari daftar tersimpan');
+      } else {
+        savedIds.push(id);
+        showToast('Artikel disimpan ke daftar bacaan');
+      }
+      localStorage.setItem('varo_saved_articles', JSON.stringify(savedIds));
+      updateSavedCount();
+      renderArticles();
+    }
+
+    function renderArticles() {
+      const query = searchInput.value.trim().toLowerCase();
+      const yearVal = yearFilter.value;
+      const sortVal = sortSelect.value;
+
+      let filtered = ARTICLES.filter(art => {
+        const matchesCat = activeCategory === 'ALL' || art.category === activeCategory;
+        const matchesYear = yearVal === 'ALL' || art.year === yearVal;
+        const matchesSaved = !showSavedOnly || savedIds.includes(art.id);
+        const matchesQuery = !query || (
+          art.title.toLowerCase().includes(query) ||
+          art.source.toLowerCase().includes(query) ||
+          art.author.toLowerCase().includes(query) ||
+          art.summary.toLowerCase().includes(query) ||
+          art.takeaway.toLowerCase().includes(query) ||
+          art.year.includes(query) ||
+          art.num.toLowerCase().includes(query)
+        );
+        return matchesCat && matchesYear && matchesSaved && matchesQuery;
+      });
+
+      if (sortVal === 'CHRONO_ASC') {
+        filtered.sort((a, b) => a.chronoOrder - b.chronoOrder);
+      } else if (sortVal === 'CHRONO_DESC') {
+        filtered.sort((a, b) => b.chronoOrder - a.chronoOrder);
+      } else {
+        filtered.sort((a, b) => a.id - b.id);
+      }
+
+      resultsCounter.textContent = `Menampilkan ${filtered.length} dari ${ARTICLES.length} sumber berita`;
+      const isFiltered = activeCategory !== 'ALL' || yearVal !== 'ALL' || showSavedOnly || query !== '';
+      resetFiltersBtn.style.display = isFiltered ? 'inline-block' : 'none';
+
+      if (filtered.length === 0) {
+        newsGrid.innerHTML = `
+          <div style="grid-column:1/-1;text-align:center;padding:3rem 1rem;background:var(--bg-secondary);border:1px solid var(--border-color);border-radius:var(--radius-md);">
+            <h4 style="font-size:1.1rem;margin-bottom:0.4rem;">Tidak ada artikel yang cocok dengan filter</h4>
+            <p style="font-size:0.86rem;color:var(--text-muted);">Coba ubah kata kunci pencarian atau atur ulang filter kategori dan tahun.</p>
+          </div>
+        `;
+        return;
+      }
+
+      newsGrid.innerHTML = filtered.map(art => {
+        const isSaved = savedIds.includes(art.id);
+        return `
+          <article class="news-card">
+            <div>
+              <div class="card-top">
+                <span class="card-num">${art.num}</span>
+                <span class="card-cat ${art.catClass}">${art.category}</span>
+              </div>
+              <div class="card-source-row">
+                <span class="card-source-name">${art.source}</span>
+                <span>${art.date}</span>
+              </div>
+              <h4 class="card-title">${art.title}</h4>
+              <p class="card-summary">${art.summary}</p>
+              <div class="card-takeaway-box">
+                <strong>Poin Kunci:</strong> ${art.takeaway}
+              </div>
+            </div>
+            <div class="card-footer">
+              <button class="card-btn-detail" onclick="openModal(${art.id})">Baca Ringkasan</button>
+              <div class="card-actions-right">
+                <button class="bookmark-btn ${isSaved ? 'saved' : ''}" onclick="toggleBookmark(${art.id})" title="Simpan Artikel">
+                  ${isSaved ? 'Tersimpan' : 'Simpan'}
+                </button>
+                <a href="${art.url}" target="_blank" rel="noopener noreferrer" class="external-link">Tautan &nearr;</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Modal Logic
+    const modal = document.getElementById('articleModal');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const modalBadgeRow = document.getElementById('modalBadgeRow');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalMeta = document.getElementById('modalMeta');
+    const modalBody = document.getElementById('modalBody');
+    const modalUrlBox = document.getElementById('modalUrlBox');
+    const modalExternalBtn = document.getElementById('modalExternalBtn');
+    const modalBookmarkBtn = document.getElementById('modalBookmarkBtn');
+    let currentModalId = null;
+
+    function openModal(id) {
+      const art = ARTICLES.find(item => item.id === id);
+      if (!art) return;
+      currentModalId = id;
+
+      modalBadgeRow.innerHTML = `
+        <span class="card-num">${art.num}</span>
+        <span class="card-cat ${art.catClass}">${art.category}</span>
+      `;
+      modalTitle.textContent = art.title;
+      modalMeta.textContent = `Sumber: ${art.source} · Penulis/Kreator: ${art.author} · Publikasi: ${art.date}`;
+
+      let videoHtml = '';
+      if (art.isVideo && art.youtubeId) {
+        videoHtml = `
+          <div class="video-embed-wrap">
+            <iframe src="https://www.youtube.com/embed/${art.youtubeId}" title="${art.title}" allowfullscreen loading="lazy"></iframe>
+          </div>
+        `;
+      }
+
+      modalBody.innerHTML = `
+        ${videoHtml}
+        <p>${art.summary}</p>
+        <div class="modal-points">
+          <h5>Rincian Fakta &amp; Analisis Utama</h5>
+          <ul>
+            ${art.points.map(pt => `<li>${pt}</li>`).join('')}
+          </ul>
+        </div>
+      `;
+
+      modalUrlBox.textContent = art.url;
+      modalExternalBtn.href = art.url;
+      updateModalBookmarkText();
+      modal.classList.add('open');
+    }
+
+    function updateModalBookmarkText() {
+      if (currentModalId === null) return;
+      const isSaved = savedIds.includes(currentModalId);
+      modalBookmarkBtn.textContent = isSaved ? 'Hapus dari Tersimpan' : 'Simpan Artikel';
+    }
+
+    modalBookmarkBtn.addEventListener('click', () => {
+      if (currentModalId !== null) {
+        toggleBookmark(currentModalId);
+        updateModalBookmarkText();
+      }
+    });
+
+    closeModalBtn.addEventListener('click', () => modal.classList.remove('open'));
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.classList.remove('open');
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') modal.classList.remove('open');
+    });
+
+    // Filter Events
+    document.querySelectorAll('#categoryPills .pill-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#categoryPills .pill-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeCategory = btn.dataset.cat;
+        renderArticles();
+      });
+    });
+
+    searchInput.addEventListener('input', renderArticles);
+    yearFilter.addEventListener('change', renderArticles);
+    sortSelect.addEventListener('change', renderArticles);
+
+    savedFilterBtn.addEventListener('click', () => {
+      showSavedOnly = !showSavedOnly;
+      savedFilterBtn.style.borderColor = showSavedOnly ? 'var(--brand-accent)' : 'var(--border-color)';
+      savedFilterBtn.style.color = showSavedOnly ? 'var(--brand-accent)' : 'var(--text-primary)';
+      renderArticles();
+    });
+
+    resetFiltersBtn.addEventListener('click', () => {
+      activeCategory = 'ALL';
+      showSavedOnly = false;
+      searchInput.value = '';
+      yearFilter.value = 'ALL';
+      sortSelect.value = 'ORIGINAL';
+      savedFilterBtn.style.borderColor = 'var(--border-color)';
+      savedFilterBtn.style.color = 'var(--text-primary)';
+      document.querySelectorAll('#categoryPills .pill-btn').forEach(b => b.classList.remove('active'));
+      document.querySelector('#categoryPills .pill-btn[data-cat="ALL"]').classList.add('active');
+      renderArticles();
+    });
+
+    // Copy 15 References
+    document.getElementById('copyRefsBtn').addEventListener('click', () => {
+      const refText = ARTICLES.map(a => `${a.id}. ${a.title} — ${a.source} (${a.date}): ${a.url}`).join('\n');
+      navigator.clipboard.writeText(refText).then(() => {
+        showToast('Seluruh 15 tautan referensi berhasil disalin!');
+      });
+    });
+
+    // Copy Conclusion Text
+    document.getElementById('copyConclusionBtn').addEventListener('click', () => {
+      const conclusionEl = document.getElementById('conclusionText');
+      const pillars = Array.from(document.querySelectorAll('.pillar-card')).map(card => {
+        const h = card.querySelector('h4').innerText;
+        const p = card.querySelector('p').innerText;
+        return `- ${h}: ${p}`;
+      }).join('\n\n');
+      const fullText = `KESIMPULAN STUDI KASUS VARO BANK (2020–2026)\n\n${pillars}\n\n${conclusionEl.innerText}`;
+      navigator.clipboard.writeText(fullText).then(() => {
+        showToast('Teks kesimpulan lengkap berhasil disalin!');
+      });
+    });
+
+    // Theme Toggle
+    const themeToggle = document.getElementById('themeToggle');
+    const savedTheme = localStorage.getItem('varo_portal_theme');
+    if (savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+      themeToggle.textContent = 'Mode Terang';
+    }
+
+    themeToggle.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (isDark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('varo_portal_theme', 'light');
+        themeToggle.textContent = 'Mode Gelap';
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('varo_portal_theme', 'dark');
+        themeToggle.textContent = 'Mode Terang';
+      }
+    });
+
+    // Initialize
+    updateSavedCount();
+    renderArticles();
+  </script>
+</body>
+</html>
