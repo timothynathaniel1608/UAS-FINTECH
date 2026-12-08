@@ -844,6 +844,76 @@
       font-weight: 800;
     }
 
+    /* Executive Key Q&A Brief at Top of Conclusion */
+    .exec-brief-section {
+      background: var(--bg-tertiary);
+      border: 1.5px solid var(--brand-primary);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      margin-bottom: 1.85rem;
+    }
+
+    .exec-brief-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand-primary);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .exec-brief-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .exec-brief-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--brand-primary);
+      border-radius: var(--radius-sm);
+      padding: 1.15rem 1.25rem;
+    }
+
+    .exec-brief-card.teal {
+      border-left-color: var(--brand-teal);
+    }
+
+    .exec-brief-card.danger {
+      border-left-color: var(--brand-accent);
+    }
+
+    .exec-brief-card.gold {
+      border-left-color: var(--brand-gold);
+    }
+
+    .exec-brief-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .exec-brief-card h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.45rem;
+    }
+
+    .exec-brief-card p {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      line-height: 1.58;
+    }
+
     .pillars-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -1065,6 +1135,7 @@
 
     @media (max-width: 680px) {
       .news-grid { grid-template-columns: 1fr; }
+      .exec-brief-grid { grid-template-columns: 1fr; }
       .pillars-grid { grid-template-columns: 1fr; }
       .search-sort-row { grid-template-columns: 1fr; }
       .metrics-panel { grid-template-columns: 1fr; }
@@ -1307,6 +1378,44 @@
             <h3>Kesimpulan Utama dari 15 Sumber Berita Varo Bank</h3>
           </div>
           <button class="btn-primary" id="copyConclusionBtn">Salin Teks Kesimpulan</button>
+        </div>
+
+        <!-- Ringkasan Pokok Bahasan (Diletakkan di Bagian Atas Kesimpulan) -->
+        <div class="exec-brief-section" id="execBriefBox">
+          <div class="exec-brief-title">RINGKASAN POKOK STUDI KASUS (4 PERTANYAAN KUNCI)</div>
+          <div class="exec-brief-grid">
+            <div class="exec-brief-card">
+              <div class="exec-brief-label">01 · Fintech yang Dipakai / Dikaji</div>
+              <h4>Varo Bank (Varo Bank, N.A. / Varo Money)</h4>
+              <p>
+                Perusahaan teknologi finansial (<em>fintech</em>) perbankan digital (<em>neobank</em>) asal Amerika Serikat yang didirikan pada 2015 dan menjadi <strong>fintech konsumen pertama di AS yang meraih lisensi bank nasional resmi</strong> dari OCC pada Juli 2020, diawasi langsung oleh OCC, FDIC, dan Federal Reserve.
+              </p>
+            </div>
+
+            <div class="exec-brief-card teal">
+              <div class="exec-brief-label">02 · Data &amp; Aset yang Berusaha Dilindungi</div>
+              <h4>Data Identitas Nasabah (KYC/AML) &amp; Dana Simpanan Pihak Ketiga</h4>
+              <p>
+                Varo melindungi <strong>data identitas pribadi, rekam jejak transaksi keuangan, serta dana simpanan nasabah</strong> melalui standar kepatuhan bank nasional, program Anti-Pencucian Uang (AML/BSA) dan deteksi aktivitas mencurigakan (diperketat pasca teguran <em>FDIC Consent Order</em> Oktober 2024), serta asuransi simpanan <strong>FDIC langsung</strong> tanpa bank perantara.
+              </p>
+            </div>
+
+            <div class="exec-brief-card danger">
+              <div class="exec-brief-label">03 · Mengapa Bisnisnya Gagal Secara Finansial</div>
+              <h4>Burn Rate Tinggi, Saldo Nasabah Kecil, &amp; Ketergantungan Modal</h4>
+              <p>
+                Beban tetap bank berlisensi, biaya teknologi, gaji, dan pemasaran (rugi Q1 2022 mencapai $84 juta; rugi 2025 sebesar $91,7 juta) jauh melampaui pendapatan. Sebanyak 98% pendapatan awal hanya berasal dari <em>interchange fee</em>, rata-rata saldo dari 7 juta akun hanya ~$30/nasabah, dan simpanan anjlok 43% ke $215 juta, sehingga bisnis gagal mandiri secara laba dan bergantung pada suntikan penyelamat (<em>lifeline</em>) $123,9 juta di 2026.
+              </p>
+            </div>
+
+            <div class="exec-brief-card gold">
+              <div class="exec-brief-label">04 · Paradoks Utama Studi Kasus</div>
+              <h4>App-nya Bagus dan Aman, tapi Bisnisnya Gagal</h4>
+              <p>
+                Secara produk dan proteksi nasabah, aplikasi Varo sangat unggul—menawarkan bunga tabungan tertinggi (5,00% APY), tanpa biaya bulanan, akses 55.000+ ATM gratis, Zelle, serta keamanan FDIC langsung. Namun, keunggulan aplikasi dan keamanan regulasi justru menciptakan biaya kepatuhan dan beban bunga tinggi yang tidak tertutupi oleh pendapatan pinjaman, sehingga <strong>produk yang disukai pengguna gagal menghasilkan model bisnis yang menguntungkan</strong>.
+              </p>
+            </div>
+          </div>
         </div>
 
         <div class="pillars-grid">
@@ -1911,15 +2020,23 @@
       });
     });
 
-    // Copy Conclusion Text
+    // Copy Conclusion Text (including the top 4-point executive brief)
     document.getElementById('copyConclusionBtn').addEventListener('click', () => {
+      const briefCards = Array.from(document.querySelectorAll('.exec-brief-card')).map(card => {
+        const label = card.querySelector('.exec-brief-label').innerText;
+        const h = card.querySelector('h4').innerText;
+        const p = card.querySelector('p').innerText;
+        return `[${label}] ${h}: ${p}`;
+      }).join('\n\n');
+
       const conclusionEl = document.getElementById('conclusionText');
       const pillars = Array.from(document.querySelectorAll('.pillar-card')).map(card => {
         const h = card.querySelector('h4').innerText;
         const p = card.querySelector('p').innerText;
         return `- ${h}: ${p}`;
       }).join('\n\n');
-      const fullText = `KESIMPULAN STUDI KASUS VARO BANK (2020–2026)\n\n${pillars}\n\n${conclusionEl.innerText}`;
+
+      const fullText = `KESIMPULAN STUDI KASUS VARO BANK (2020–2026)\n\nRINGKASAN POKOK:\n${briefCards}\n\nANALISIS EMPAT PILAR:\n${pillars}\n\n${conclusionEl.innerText}`;
       navigator.clipboard.writeText(fullText).then(() => {
         showToast('Teks kesimpulan lengkap berhasil disalin!');
       });
